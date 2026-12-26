@@ -11,8 +11,8 @@
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="apple-touch-icon" href="./touch.png">
   <title>澳門夜行 · Macao Afterlight</title>
-  <script type="module" crossorigin src="./assets/index-zkAixqxL.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Bo1684y2.css">
+  <script type="module" crossorigin src="./assets/index-D7jmU2NI.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Bw-g76cW.css">
 </head>
 <body>
   <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
@@ -54,6 +54,10 @@
         <div id="vitals"><i id="health"></i></div>
       </div>
       <div id="driving" hidden><b id="speed">0</b> km/h <small id="bodywork"></small></div>
+      <section id="routeService" aria-label="行車資訊" hidden>
+        <b id="wallet"></b>
+        <div><svg id="repairHeading" aria-hidden="true" viewBox="0 0 16 16"><path d="M8 1 14 14 8 11 2 14Z" fill="currentColor" stroke="none"/></svg><span id="serviceDistance"></span><span id="serviceKey"></span></div>
+      </section>
       <div id="context" hidden></div>
       <div id="condition" hidden><span>體力</span><meter min="0" max="100" value="100" aria-label="體力"></meter></div>
       <div id="toast" role="status" hidden></div>
@@ -67,6 +71,7 @@
         <button data-key="KeyQ" class="guard" aria-label="格擋"><svg><use href="#i-guard"/></svg></button>
         <button data-key="KeyC" class="evade" aria-label="閃避"><svg><use href="#i-dodge"/></svg></button>
         <button data-key="KeyG" class="kick" aria-label="踢腿" hidden>踢腿</button>
+        <button data-key="KeyR" id="service" hidden>維修</button>
         <button data-key="KeyH" class="hail" aria-label="截車" hidden>截車</button>
       </div>
       <div id="credit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> · 工程試景</div>
@@ -127,7 +132,7 @@
         <button id="homeStreet">返回羅馬街 <svg><use href="#i-pin"/></svg></button>
       </div>
       <div id="manual">左手移動，右手拖曳轉向。按互動鍵上落車或交談。<br>WASD 移動 · Shift 跑步 · 空白 跳躍或煞車 · E 互動<br>F 出拳或反擊 · Q 格擋 · C 閃避 · M 地圖 · Esc 暫停</div>
-      <footer><p id="offline">正在檢查離線版本…</p><p id="upgrade" hidden>有新版本。關閉所有遊戲視窗再開啟即可更新。</p><span id="engine"></span> · <a href="./GEODATA.txt" target="_blank">地圖來源</a> · <a href="./macao.json.gz" download>ODbL 1.0</a> · <a href="./THIRD-PARTY.txt" target="_blank">程式授權</a></footer>
+      <footer><p id="localProgress"></p><p id="offline">正在檢查離線版本…</p><p id="upgrade" hidden>有新版本。關閉所有遊戲視窗再開啟即可更新。</p><span id="engine"></span> · <a href="./GEODATA.txt" target="_blank">地圖來源</a> · <a href="./macao.json.gz" download>ODbL 1.0</a> · <a href="./THIRD-PARTY.txt" target="_blank">程式授權</a></footer>
     </div>
   </section>
   <dialog id="map" aria-labelledby="guideTitle">
