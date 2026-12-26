@@ -11,8 +11,8 @@
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="apple-touch-icon" href="./touch.png">
   <title>澳門夜行 · Macao Afterlight</title>
-  <script type="module" crossorigin src="./assets/index-CDVAx-p0.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DarKbsck.css">
+  <script type="module" crossorigin src="./assets/index-CnHksT9s.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-G61c-GCP.css">
 </head>
 <body>
   <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
@@ -41,9 +41,10 @@
     <canvas id="world" aria-label="澳門夜行第三身城市探索"></canvas>
     <div id="shade"></div>
     <section id="hud" aria-label="遊戲資訊">
-      <div class="location"><div class="location-mark"><svg><use href="#i-pin"/></svg></div>
-        <div id="street"><strong>羅馬街</strong><small>Rua de Roma</small></div>
-      </div>
+      <button type="button" class="location" id="guidePin" aria-label="街區導覽" aria-haspopup="dialog" aria-controls="map" title="街區導覽 · M">
+        <span class="location-mark"><svg><use href="#i-map"/></svg></span>
+        <span id="street"><strong>羅馬街</strong><small>Rua de Roma</small></span>
+      </button>
       <div id="status"><span id="clock">19:12</span><span id="cash">$ 280</span><button id="openCreator" aria-label="創建角色"><svg><use href="#i-edit"/></svg><span>創建角色</span></button><button id="heroView" aria-label="人物近鏡"><svg><use href="#i-person"/></svg></button><button id="menu" aria-label="暫停選單"><svg><use href="#i-menu"/></svg></button></div>
       <div id="objective"><div class="quest-mark"></div><div><small id="chapter">序章　末班之前</small><span id="task">去街角搵阿澄</span></div><b id="distance"></b></div>
       <div id="heat" hidden></div>
@@ -126,7 +127,24 @@
       <footer><p id="offline">正在檢查離線版本…</p><p id="upgrade" hidden>有新版本。關閉所有遊戲視窗再開啟即可更新。</p><span id="engine"></span> · <a href="./GEODATA.txt" target="_blank">地圖來源</a> · <a href="./macao.json.gz" download>ODbL 1.0</a> · <a href="./THIRD-PARTY.txt" target="_blank">程式授權</a></footer>
     </div>
   </section>
-  <section class="overlay" id="map" hidden aria-label="全澳地圖"></section>
+  <dialog id="map" aria-labelledby="guideTitle">
+    <div class="guide-top">
+      <div><small>MACAO · NAPE</small><h2 id="guideTitle">街區導覽</h2></div>
+      <nav id="guideRegions" aria-label="分區"></nav>
+      <button id="guideClose" type="button" aria-label="關閉導覽" autofocus><svg><use href="#i-cross"/></svg></button>
+    </div>
+    <div class="guide-chart">
+      <canvas id="guideChart" aria-hidden="true"></canvas>
+      <div id="guidePins" aria-label="地圖地點" role="group"></div>
+      <span class="guide-north" aria-label="北">N</span>
+      <span class="guide-key"><span id="guideScale"></span><span id="guideHere">你的位置</span></span>
+      <a class="guide-source" href="./GEODATA.txt" rel="noopener" target="_blank">© OpenStreetMap contributors</a>
+    </div>
+    <div class="guide-stops">
+      <div id="guideStops" role="group" aria-label="起步地點"></div>
+      <button type="button" id="guideGo"><span aria-live="polite"></span><svg><use href="#i-next"/></svg></button>
+    </div>
+  </dialog>
   <section class="overlay" id="story" hidden aria-label="故事對話"></section>
   <section id="loading" role="status">
     <img src="./mark.svg" width="84" height="84" alt="">
