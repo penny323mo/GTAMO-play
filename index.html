@@ -11,8 +11,8 @@
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="apple-touch-icon" href="./touch.png">
   <title>澳門夜行 · Macao Afterlight</title>
-  <script type="module" crossorigin src="./assets/index-CjLchi2c.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-A7YDZKrj.css">
+  <script type="module" crossorigin src="./assets/index-zkAixqxL.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Bo1684y2.css">
 </head>
 <body>
   <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
@@ -55,6 +55,7 @@
       </div>
       <div id="driving" hidden><b id="speed">0</b> km/h <small id="bodywork"></small></div>
       <div id="context" hidden></div>
+      <div id="condition" hidden><span>體力</span><meter min="0" max="100" value="100" aria-label="體力"></meter></div>
       <div id="toast" role="status" hidden></div>
       <div id="keyboard"><kbd>WASD</kbd> 移動 <kbd>Shift</kbd> 跑步 <kbd>空白</kbd> 跳躍 <span class="world-lab"><kbd>E</kbd> 互動 <kbd>M</kbd> 地圖</span></div>
       <div id="touch">
@@ -65,6 +66,8 @@
         <button data-key="KeyF" class="attack" aria-label="出拳或反擊"><svg><use href="#i-fist"/></svg></button>
         <button data-key="KeyQ" class="guard" aria-label="格擋"><svg><use href="#i-guard"/></svg></button>
         <button data-key="KeyC" class="evade" aria-label="閃避"><svg><use href="#i-dodge"/></svg></button>
+        <button data-key="KeyG" class="kick" aria-label="踢腿" hidden>踢腿</button>
+        <button data-key="KeyH" class="hail" aria-label="截車" hidden>截車</button>
       </div>
       <div id="credit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> · 工程試景</div>
     </section>
