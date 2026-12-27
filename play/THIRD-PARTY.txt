@@ -456,6 +456,10 @@ https://vroid.pixiv.help/hc/en-us/articles/4402614652569-Do-VRoid-Studio-s-sampl
 https://handy.moe/3d/hair-sample-male/
 https://creativecommons.org/publicdomain/zero/1.0/
 
+--- Character locomotion · Rokoko free walk and run cycles ---
+02-walkforward and 05-running-treadmill · measured and retargeted for GTAmo.
+https://www.rokoko.com/resources/rokoko-mocap-16-free-walk-and-run-cycle-animations
+
 --- Basis Universal transcoder, Binomial LLC ---
 https://github.com/BinomialLLC/basis_universal
                                  Apache License

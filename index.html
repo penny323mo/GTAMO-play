@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-Hant-MO">
-<head><meta name="afterlight-release" content="a2e9c7e5c6ccf35bff3a029bf46c5e79f0a929277db279681d6f600f0e78c300">
+<head><meta name="afterlight-release" content="cade1a232116d20350a26f2ad2df44241db9ce848231e496e9edb3dda61929ef">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
   <meta name="theme-color" content="#0b1020">
@@ -12,8 +12,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="./touch.png">
   <link rel="preload" as="font" type="font/woff2" href="./assets/gtamo-tc.woff2" crossorigin>
   <title>GTAmo</title>
-  <script type="module" crossorigin src="./assets/index-uv9MUFPG.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CEn5_pgF.css">
+  <script type="module" crossorigin src="./assets/index-Bq2IOAwX.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B7bYe6zH.css">
 </head>
 <body>
   <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
@@ -61,6 +61,7 @@
         <div><svg id="repairHeading" aria-hidden="true" viewBox="0 0 16 16"><path d="M8 1 14 14 8 11 2 14Z" fill="currentColor" stroke="none"/></svg><span id="serviceDistance"></span><span id="serviceKey"></span></div>
       </section>
       <div id="context" hidden></div>
+      <div id="contactMark" aria-hidden="true" hidden><b></b><i></i></div>
       <div id="condition" hidden><span>體力</span><meter min="0" max="100" value="100" aria-label="體力"></meter></div>
       <div id="toast" role="status" hidden></div>
       <div id="keyboard"><kbd>WASD</kbd> 移動 <kbd>Shift</kbd> 跑步 <kbd>空白</kbd> 跳躍 <span class="world-lab"><kbd>E</kbd> 互動 <kbd>M</kbd> 地圖</span></div>
@@ -74,9 +75,10 @@
         <button data-key="KeyC" class="evade" aria-label="閃避"><svg><use href="#i-dodge"/></svg></button>
         <button data-key="KeyG" class="kick" aria-label="踢腿" hidden>踢腿</button>
         <button data-key="KeyR" id="service" hidden>維修</button>
+        <button data-key="KeyJ" class="pull" aria-label="拉司機" hidden>拉司機</button>
         <button data-key="KeyH" class="hail" aria-label="截車" hidden>截車</button>
       </div>
-      <div id="credit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> · 工程試景</div>
+      <div id="credit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></div>
     </section>
   </main>
   <section id="portrait" aria-label="角色檢視" hidden>
@@ -143,7 +145,7 @@
       <footer>
         <p id="localProgress"></p><p id="offline">正在檢查離線版本…</p><p id="upgrade" hidden>有新版本。關閉所有遊戲視窗再開啟即可更新。</p>
         <details id="pauseHelp"><summary>操作指南</summary>
-          <div id="manual">左手移動，右手拖曳轉向。按互動鍵上落車或交談。<br>WASD 移動 · Shift 跑步 · 空白 跳躍或煞車 · E 互動<br>F 出拳或反擊 · Q 格擋 · C 閃避 · M 地圖 · Esc 暫停</div>
+          <div id="manual">左手移動，右手拖曳轉向。按互動鍵上落車或交談。<br>WASD 移動 · Shift 跑步 · 空白 跳躍或煞車 · E 互動<br>F 出拳或反擊 · G 踢腿 · Q 格擋 · C 閃避 · M 地圖 · Esc 暫停</div>
         </details>
         <details id="pauseInfo"><summary>版本及授權</summary>
           <span id="engine"></span> · <a href="./GEODATA.txt" target="_blank">地圖來源</a> · <a href="./macao.json.gz" download>ODbL 1.0</a> · <a href="./THIRD-PARTY.txt" target="_blank">程式授權</a>
@@ -233,7 +235,9 @@
     <h2 id="helpTitle">操作指南</h2>
     <dl>
       <dt>步行</dt><dd>左手推搖桿，右手拖動畫面轉鏡。按住跑步加速，輕按跳躍。</dd>
-      <dt>互動</dt><dd>行近車門上車，或者喺路邊截車。撳左上角小地圖揀目的地。</dd>
+      <dt>互動</dt><dd>行近物件執起，瞄準後撳掟出。撳小地圖揀目的地。</dd>
+      <dt>截車</dt><dd>喺路邊撳截車，等私家車停定。揀拉司機，等佢落車再撳搶車。</dd>
+      <dt>格鬥</dt><dd>行近出拳或踢腿，收招時再撳可以連擊。擋開或閃避後撳反擊。</dd>
       <dt>駕駛</dt><dd>左手轉向，右手控制油門同煞車。停定後繼續按住煞車就會倒車，鬆手停低。</dd>
       <dt>鍵盤</dt><dd>WASD 移動或駕駛，Shift 跑步，空白鍵跳躍或煞車。E 互動，M 導覽，Esc 暫停。</dd>
     </dl>
