@@ -1,6 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-<rect width="100" height="100" rx="23" fill="#132235"/>
-<circle cx="53" cy="41" r="26" fill="#ffb16f"/>
-<path fill="#132235" d="M15 62h70V48L67 51V38H56V25h-5v14H40v13H29V41H18z"/>
-<path d="M16 68q9-8 20 0t22 0 23 0M24 78q8-6 16 0t18 0 17 0" fill="none" stroke="#80efd3" stroke-width="5" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>GTAmo</title>
+  <defs>
+    <linearGradient id="dusk" x2="0" y2="1">
+      <stop stop-color="#fff2a3"/><stop offset=".36" stop-color="#ffba48"/><stop offset=".77" stop-color="#ff522e"/><stop offset="1" stop-color="#ef2a44"/>
+    </linearGradient>
+    <linearGradient id="tail" x2=".35" y2="1">
+      <stop stop-color="#ffdf70"/><stop offset=".36" stop-color="#ff7739"/><stop offset="1" stop-color="#ff283e"/>
+    </linearGradient>
+    <radialGradient id="sky" cy=".44" r=".53">
+      <stop offset=".62" stop-color="#432035"/><stop offset="1" stop-color="#0b1020"/>
+    </radialGradient>
+  </defs>
+  <path fill="#0b1020" d="M0 0h512v512H0z"/>
+  <circle cx="256" cy="229" r="220" fill="url(#sky)"/>
+  <circle cx="256" cy="229" r="181" fill="url(#dusk)"/>
+  <path fill="#ff7c33" d="M76 213h110l-110 7zm357-20-81 6h82z"/>
+  <g fill="#0b1020">
+    <path d="M57 293h33v-55h18v-13h17v13h11v37h12v-65h20v39h14v40h141v-43h18v-26h24v54h13v-86l18-8v72h23v-18h13v44h37l-24 108H68z"/>
+    <path d="M174 315a82 49 0 0 1 164 0zm44-45c0-45-14-79-41-113q36 6 55 54c-6-29-24-48-33-78 22 9 37 29 45 49-9-30-11-57-9-73l14 11c4-20 20-40 41-53l-5 44 24-7c-2 20-11 49-24 74 12-18 26-31 45-39-5 27-24 47-33 74q20-41 46-49c-26 45-40 66-44 106z"/>
+    <path d="M52 319h408v100H52z"/>
+  </g>
+  <path fill="url(#dusk)" d="M250 265q-1-80-31-107 36 26 41 107zm16 0q1-91 31-141-20 51-20 141zm-8-95q-8-45 20-82-10 27-12 55zM207 292q45-36 95 0-49-20-95 0z"/>
+  <path fill="url(#tail)" d="M123 456C144 385 394 374 305 330c-21-11-58-14-108-14 78-8 151 4 164 28 23 43-116 67-141 112z"/>
+  <path fill="url(#dusk)" d="M72 419c29-53 227-63 221-86 55 25-168 54-187 86z"/>
+  <path fill="#ff503b" d="M272 428c38-36 127-53 117-87 30 31-64 62-82 87z"/>
 </svg>
