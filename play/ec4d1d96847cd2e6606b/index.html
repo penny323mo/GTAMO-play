@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="zh-Hant-MO">
+<head><meta name="afterlight-release" content="a2131a626190913d3fde998ae14d3adf33128a57f5b74150ad48fb03aed062a7">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="GTAmo">
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" sizes="180x180" href="./touch.png">
+  <link rel="preload" as="font" type="font/woff2" href="./assets/gtamo-tc.woff2" crossorigin>
+  <title>GTAmo</title>
+  <script type="module" crossorigin src="./assets/index-DQ6XU2S7.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B7bYe6zH.css">
+</head>
+<body>
+  <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="M15 5 19 9M4 20l5-1L21 7a2 2 0 0 0 0-3l-1-1a2 2 0 0 0-3 0L5 15Z"/></symbol>
+    <symbol id="i-roll" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4" transform="rotate(15 12 12)"/><path d="m9 7 .1.1m2.9 4.9.1.1m2.9 4.9.1.1" stroke-width="2.7"/></symbol>
+    <symbol id="i-undo" viewBox="0 0 24 24"><path d="M4 9h10a6 6 0 0 1 0 12h-4M9 4 4 9l5 5"/></symbol>
+    <symbol id="i-compare" viewBox="0 0 24 24"><path d="M12 3v18M8 5H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h3m8 0h3a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-spin" viewBox="0 0 24 24"><path d="M18 8c3 1 5 2.5 5 4 0 3-5 5-11 5S1 15 1 12c0-1.5 2-3 5-4M4 5l3 3-3 3"/></symbol>
+    <symbol id="i-person" viewBox="0 0 24 24"><path d="M10 4H4v6m10-6h6v6M4 14v6h6m4 0h6v-6"/><circle cx="12" cy="9.5" r="2.5"/><path d="M7.5 17a4.5 4.5 0 0 1 9 0"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14" stroke-width="3"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-8 7-13A7 7 0 0 0 5 9c0 5 7 13 7 13Z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+    <symbol id="i-jump" viewBox="0 0 24 24"><path d="m6 11 6-7 6 7m-12 7 6-7 6 7"/></symbol>
+    <symbol id="i-run" viewBox="0 0 24 24"><circle cx="15" cy="4" r="1.7"/><path d="m5 11 4-4 4 1 2 4 5-1M3 19l5-1 4-10m-2 6 5 2-2 6"/></symbol>
+    <symbol id="i-action" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/><path d="m7 12 4 4 6-8"/></symbol>
+    <symbol id="i-fist" viewBox="0 0 24 24"><path d="m5 13-1-3 2-6h3l1 3 1-4h3l1 4 1-3 3 1v9l-3 3v4H8v-4l-4-4 1-3h6l2 3-5 1"/></symbol>
+    <symbol id="i-guard" viewBox="0 0 24 24"><path d="M12 3 4 6v6q1 6 8 10 7-4 8-10V6Z"/></symbol>
+    <symbol id="i-dodge" viewBox="0 0 24 24"><path d="m8 4-6 6 6 6m-6-6h12q6 0 6 8v2"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3ZM9 3v15m6-12v15"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-cross" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.4"/><path d="m9.5 4 .7-2h3.6l.7 2 2.3 1.4 2.3-.3 1.9 3-1.5 2v3.5l1.6 2.1-1.9 3.2-2.6-.3-2.1 1.3-.7 2.1h-3.6l-.7-2.1-2.1-1.3-2.6.3-1.9-3.2 1.6-2.1v-3.5L3 8.1l1.9-3 2.3.3z"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="m3 12 3-7h12l3 7v6H3ZM3 12h18M6 15h2m8 0h2M5 18v2m14-2v2"/></symbol>
+  </svg>
+  <main id="play" inert>
+    <canvas id="world" tabindex="-1" aria-label="GTAmo 第三身城市探索"></canvas>
+    <div id="shade"></div>
+    <section id="hud" aria-label="遊戲資訊">
+      <button type="button" class="location" id="guidePin" aria-label="街區導覽" aria-haspopup="dialog" aria-controls="map" title="街區導覽 · M">
+        <span class="location-mark"><svg><use href="#i-map"/></svg></span>
+        <span id="street"><strong>羅馬街</strong><small>Rua de Roma</small></span>
+      </button>
+      <div id="status"><span id="clock">19:12</span><span id="cash">$ 280</span><button id="openCreator" aria-label="創建角色"><svg><use href="#i-edit"/></svg><span>創建角色</span></button><button id="heroView" aria-label="人物近鏡"><svg><use href="#i-person"/></svg></button><button id="menu" aria-label="暫停選單"><svg><use href="#i-menu"/></svg></button></div>
+      <div id="objective"><div class="quest-mark"></div><div><small id="chapter">序章　末班之前</small><span id="task">去街角搵阿澄</span></div><b id="distance"></b></div>
+      <div id="heat" hidden></div>
+      <div id="waypoint" hidden><span></span><b></b></div>
+      <div id="compass">
+        <button id="mapButton" aria-label="打開全澳地圖"><canvas id="radar" width="400" height="400"></canvas><span>N</span></button>
+        <div id="vitals"><i id="health"></i></div>
+      </div>
+      <div id="driving" hidden><span id="gear" hidden></span><b id="speed">0</b> km/h <small id="bodywork"></small></div>
+      <section id="routeService" aria-label="行車資訊" hidden>
+        <b id="wallet"></b>
+        <div><svg id="repairHeading" aria-hidden="true" viewBox="0 0 16 16"><path d="M8 1 14 14 8 11 2 14Z" fill="currentColor" stroke="none"/></svg><span id="serviceDistance"></span><span id="serviceKey"></span></div>
+      </section>
+      <div id="context" hidden></div>
+      <div id="contactMark" aria-hidden="true" hidden><b></b><i></i></div>
+      <div id="condition" hidden><span>體力</span><meter min="0" max="100" value="100" aria-label="體力"></meter></div>
+      <div id="toast" role="status" hidden></div>
+      <div id="keyboard"><kbd>WASD</kbd> 移動 <kbd>Shift</kbd> 跑步 <kbd>空白</kbd> 跳躍 <span class="world-lab"><kbd>E</kbd> 互動 <kbd>M</kbd> 地圖</span></div>
+      <div id="touch">
+        <div id="pad"><div id="stick"></div></div>
+        <button data-key="ShiftLeft" class="run" aria-label="跑步"><svg><use href="#i-run"/></svg></button>
+        <button data-key="Space" data-drive-key="BrakeReverse" class="jump" aria-label="跳躍或煞車"><svg><use href="#i-jump"/></svg></button>
+        <button data-key="KeyE" class="use" aria-label="互動或上落車"><svg><use href="#i-action"/></svg></button>
+        <button data-key="KeyF" class="attack" aria-label="出拳或反擊"><svg><use href="#i-fist"/></svg></button>
+        <button data-key="KeyQ" class="guard" aria-label="格擋"><svg><use href="#i-guard"/></svg></button>
+        <button data-key="KeyC" class="evade" aria-label="閃避"><svg><use href="#i-dodge"/></svg></button>
+        <button data-key="KeyG" class="kick" aria-label="踢腿" hidden>踢腿</button>
+        <button data-key="KeyR" id="service" hidden>維修</button>
+        <button data-key="KeyJ" class="pull" aria-label="拉司機" hidden>拉司機</button>
+        <button data-key="KeyH" class="hail" aria-label="截車" hidden>截車</button>
+      </div>
+      <div id="credit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></div>
+    </section>
+  </main>
+  <section id="portrait" aria-label="角色檢視" hidden>
+    <div class="identity"><small>GTAmo</small><h2>阿朗</h2><span>送件員</span></div>
+    <button id="portraitEdit"><svg><use href="#i-edit"/></svg>創建角色</button>
+    <button id="backToStreet"><svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg>返回羅馬街</button>
+    <div class="orbit-hint"><svg viewBox="0 0 32 24"><path d="M23 6c5 1 8 3 8 6 0 4-7 7-15 7S1 16 1 12c0-3 3-5 8-6m-4-3 5 3-3 5"/></svg>拖曳旋轉</div>
+    <div class="poses" role="group" aria-label="人物動作">
+      <button id="pose-idle" aria-pressed="true">站立</button>
+      <button id="pose-walk" aria-pressed="false">行走</button>
+      <button id="pose-run" aria-pressed="false">跑步</button>
+      <button id="portraitNear" aria-pressed="false"><svg><use href="#i-person"/></svg><span>近鏡</span></button>
+    </div>
+  </section>
+  <section id="creator" aria-labelledby="creatorTitle" hidden>
+    <div id="previewArea">
+      <div class="creatorBrand"><img src="./mark.svg" width="42" height="42" alt=""><div>GTAmo<small>澳門 · MACAO</small></div></div>
+      <div class="modelMeta"><span>阿朗</span><i></i><span id="creatorHeight"></span></div>
+      <div class="sweepHint"><svg><use href="#i-spin"/></svg>拖曳旋轉</div>
+      <div id="compareLabel" hidden>修改前</div>
+      <div class="previewTools" role="group" aria-label="預覽角色">
+        <button id="preview-front">正面</button><button id="preview-side">側面</button><button id="preview-back">背面</button>
+        <button id="preview-zoom"><svg><use href="#i-person"/></svg><span>全身</span></button>
+        <button id="preview-run"><svg><use href="#i-run"/></svg><span>試跑</span></button>
+      </div>
+    </div>
+    <div id="editDock">
+      <div class="creatorHeading"><h2 id="creatorTitle">創建角色</h2>
+        <button id="creatorUndo" aria-label="復原上一步" title="復原上一步"><svg><use href="#i-undo"/></svg></button>
+        <button id="creatorReset">重設</button>
+        <button id="creatorRandom"><svg><use href="#i-roll"/></svg>隨機</button>
+      </div>
+      <div id="editTabs" role="group" aria-label="造型分類"></div>
+      <div id="editPart" role="group" aria-label="五官部位"></div>
+      <div id="editChoices"></div>
+      <div id="creatorWarning" role="alert" hidden>未能儲存到呢部裝置。可以重試，或<button id="useOnce">只用今次</button>。</div>
+      <div class="creatorActions">
+        <button id="creatorCancel">取消</button>
+        <button id="creatorCompare" title="按住睇修改前"><svg><use href="#i-compare"/></svg>按住對比</button>
+        <button id="creatorSave">完成造型 <svg><use href="#i-next"/></svg></button>
+      </div>
+    </div>
+  </section>
+  <section class="overlay" id="pause" aria-label="暫停" hidden>
+    <div class="panel">
+      <header>
+        <img class="pauseScene" src="./assets/macao-dusk.webp" alt="">
+        <div class="pauseCity"><i aria-hidden="true"></i>遊戲暫停</div>
+        <h1><img class="gameLogo" src="./assets/gtamo-skyline.webp" width="2172" height="724" alt="GTAmo" fetchpriority="high"></h1>
+      </header>
+      <div class="options">
+        <button class="solid" id="resume"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5 20 12 6 20.5Z"/></svg>繼續遊戲</button>
+        <button id="showCreator">創建角色 <svg><use href="#i-edit"/></svg></button>
+        <button id="showPortrait">人物近鏡 <svg><use href="#i-person"/></svg></button>
+        <button id="weather">天氣 <span>晴天</span></button>
+        <button id="time">時段 <span>入夜</span></button>
+        <button id="atlas">全澳地圖 <svg><use href="#i-map"/></svg></button>
+        <button id="sound">聲音 <span>關</span></button>
+        <button id="pauseOptions">遊戲設定 <svg><use href="#i-settings"/></svg></button>
+        <button id="homeStreet">返回羅馬街 <svg><use href="#i-pin"/></svg></button>
+        <button id="returnTitle">返回主選單 <svg><use href="#i-undo"/></svg></button>
+        <p id="optionsWarning" role="status" hidden></p>
+      </div>
+      <footer>
+        <p id="localProgress"></p><p id="offline">正在檢查離線版本…</p><p id="upgrade" hidden>有新版本。關閉所有遊戲視窗再開啟即可更新。</p>
+        <details id="pauseHelp"><summary>操作指南</summary>
+          <div id="manual">左手移動，右手拖曳轉向。按互動鍵上落車或交談。<br>WASD 移動 · Shift 跑步 · 空白 跳躍或煞車 · E 互動<br>F 出拳或反擊 · G 踢腿 · Q 格擋 · C 閃避 · M 地圖 · Esc 暫停</div>
+        </details>
+        <details id="pauseInfo"><summary>版本及授權</summary>
+          <span id="engine"></span> · <a href="./GEODATA.txt" target="_blank">地圖來源</a> · <a href="./macao.json.gz" download>ODbL 1.0</a> · <a href="./THIRD-PARTY.txt" target="_blank">程式授權</a>
+        </details>
+      </footer>
+    </div>
+  </section>
+  <dialog id="map" aria-labelledby="guideTitle">
+    <div class="guide-top">
+      <div><small id="guideSubtitle">MACAO · NAPE</small><h2 id="guideTitle">街區導覽</h2></div>
+      <nav id="guideRegions" aria-label="分區"></nav>
+      <button id="guideFlip" type="button" aria-controls="guideRegions guideStops guidePins">
+        <svg aria-hidden="true"><use href="#i-pin"/></svg><span>地標</span>
+      </button>
+      <button id="guideClose" type="button" aria-label="關閉導覽" autofocus><svg><use href="#i-cross"/></svg></button>
+    </div>
+    <div class="guide-chart">
+      <canvas id="guideChart" aria-hidden="true"></canvas>
+      <div id="guidePins" aria-label="地圖地點" role="group"></div>
+      <span class="guide-north" aria-label="北">N</span>
+      <span class="guide-key"><span id="guideScale"></span><span id="guideHere">你的位置</span></span>
+      <a class="guide-source" href="./GEODATA.txt" rel="noopener" target="_blank">© OpenStreetMap contributors</a>
+    </div>
+    <div class="guide-stops">
+      <div id="guideStops" role="group" aria-label="起步地點"></div>
+      <button type="button" id="guideGo"><span aria-live="polite"></span><svg><use href="#i-next"/></svg></button>
+    </div>
+  </dialog>
+  <section class="overlay" id="story" hidden aria-label="故事對話"></section>
+  <section id="loading" class="atTitle" aria-labelledby="launchTitle">
+    <img id="launchArt" src="./assets/macao-dusk.webp" fetchpriority="high" alt="">
+    <div class="launchLayout">
+      <div class="launchIdentity">
+        <div class="launchCity"><i aria-hidden="true"></i>澳門<span lang="pt-MO">MACAO</span></div>
+        <h1 id="launchTitle" aria-label="GTAmo">
+          <img class="gameLogo" src="./assets/gtamo-skyline.webp" width="2172" height="724" alt="GTAmo" fetchpriority="high">
+        </h1>
+      </div>
+      <nav id="titleMenu" aria-label="主選單" aria-busy="true">
+        <button id="visitGame" class="menuAction" hidden><svg aria-hidden="true"><use href="#i-pin"/></svg>前往<span id="visitName"></span></button>
+        <button id="newGame" class="menuAction" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5 20 12 6 20.5Z" fill="currentColor" stroke-width="1.5"/></svg>開始遊戲</button>
+        <button id="continueGame" class="menuAction" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10a9 9 0 1 1 2.2 8.1M3 4v6h6M12 7v5l3 2"/></svg>繼續遊戲<span id="continueName">未有存檔</span></button>
+        <div class="titleUtilities">
+          <button id="openSettings" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#i-settings"/></svg>設定</button>
+          <button id="openHelp" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12q2 0 3 4l1.5 7q.3 4-3.4 2L16 16H8l-3.1 3q-3.7 2-3.4-2L3 10q1-4 3-4zM5.5 11h4m-2-2v4m8-1h.1m2.4-2h.1"/></svg>操作指南</button>
+        </div>
+        <p id="menuMessage" role="status"></p>
+      </nav>
+      <div class="launchInfo" id="launchInfo" hidden>
+        <div class="launchLocation">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>
+          <span id="launchPlace">羅馬街</span><span id="launchPortuguese" lang="pt-MO">Rua de Roma</span>
+        </div>
+        <div class="launchStatus">
+          <p id="progress" role="status">正在載入街道…</p>
+          <span id="launchPercent" aria-hidden="true">0%</span>
+        </div>
+        <div id="launchTrack" role="progressbar" aria-label="載入進度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="launchBar"></i></div>
+        <button id="retry" hidden>重新載入</button>
+      </div>
+      <footer>地圖資料 © OpenStreetMap contributors · ODbL 1.0</footer>
+    </div>
+    <section id="journeySelect" aria-label="選擇起始區" hidden>
+      <div class="startHead"><button id="backTitle" aria-label="返回主選單"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><h2>選擇起始區</h2></div>
+      <div id="districts" role="group" aria-label="起始區">
+        <button data-region="0"><svg viewBox="0 0 160 108" aria-hidden="true"><path d="M16 99V47h26v52m-14-52V35h13v12M48 99V20h36v79M53 20v-6h26v6M92 99V38h30v61m-24-61V30h18v8M131 99V55h20v44M56 28h20M56 39h20M56 50h20M56 61h20M23 56h12m-12 10h12m65-18v26m12-26v26m24-10h10m-10 10h10"/><path d="M8 99h151M0 92h32l3-12h58l32 12h35"/></svg><span>皇朝街區</span></button>
+        <button data-region="1"><svg viewBox="0 0 160 108" aria-hidden="true"><path d="M0 94q17-4 39 0t42 0 42 0 37 0m-160 8q17-4 39 0t42 0 42 0 37 0M16 90q23-18 52-11m20-1q26-5 55 13M61 86q18-14 38 0M69 80l3-16q-13-25 7-35l-1-9q7-13 10 1l-2 10q13 2 6 27l5 22M83 35q0 11-10 22l15 10M99 71q13-11 26-2m-76 1q7-9 17-4"/><circle cx="83" cy="23" r="16"/></svg><span>文化海濱</span></button>
+        <button data-region="2"><svg viewBox="0 0 160 108" aria-hidden="true"><path d="M12 99V58h22v22m87 4V50l24 6v43M38 88Q75 77 119 60v30M10 99h140M47 84Q46 50 31 36q11 1 21 9L45 19q14 4 21 14L62 12q13 7 15 10Q86 7 95 4l-5 18 19-7-10 22 20-7q-14 16-15 34M48 43q13 13 16 34m0-45q12 12 12 40m15-49q-8 22-6 45m14-31q-7 17-5 28M22 67v14m111-20v15M43 92q27-2 71-22"/></svg><span>酒店區</span></button>
+      </div>
+      <div id="startingStops" role="group" aria-label="落腳點"></div>
+      <button id="startJourney" class="accentButton">出發<span id="startName"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+    </section>
+  </section>
+  <dialog id="gameOptions" class="titleDialog" aria-labelledby="settingsTitle">
+    <h2 id="settingsTitle">遊戲設定</h2>
+    <div class="gameSetting"><b>起始時段</b><div role="group" aria-label="起始時段" data-option="time"><button data-value="11">上午</button><button data-value="15.9">午後</button><button data-value="19.2">夜晚</button></div></div>
+    <div class="gameSetting"><b>天氣</b><div role="group" aria-label="天氣" data-option="rain"><button data-value="0">晴天</button><button data-value="1">雨天</button></div></div>
+    <div class="gameSetting"><b>步行轉鏡速度</b><div role="group" aria-label="步行轉鏡速度" data-option="look"><button data-value="0.7">慢</button><button data-value="1">標準</button><button data-value="1.35">快</button></div></div>
+    <div class="dialogActions"><button id="cancelOptions">取消</button><button id="applyOptions" class="accentButton">套用設定</button></div>
+  </dialog>
+  <dialog id="replaceJourney" class="titleDialog" aria-labelledby="replaceTitle">
+    <h2 id="replaceTitle">重新開始遊戲？</h2>
+    <p id="replaceDetails"></p>
+    <div class="dialogActions"><button id="cancelJourney" autofocus>取消</button><button class="accentButton" id="confirmJourney">確認重新開始</button></div>
+  </dialog>
+  <dialog id="controlHelp" class="titleDialog" aria-labelledby="helpTitle">
+    <h2 id="helpTitle">操作指南</h2>
+    <dl>
+      <dt>步行</dt><dd>左手推搖桿，右手拖動畫面轉鏡。按住跑步加速，輕按跳躍。</dd>
+      <dt>互動</dt><dd>行近物件執起，瞄準後撳掟出。撳小地圖揀目的地。</dd>
+      <dt>截車</dt><dd>喺路邊撳截車，等私家車停定。揀拉司機，等佢落車再撳搶車。</dd>
+      <dt>格鬥</dt><dd>行近出拳或踢腿，收招時再撳可以連擊。擋開或閃避後撳反擊。</dd>
+      <dt>駕駛</dt><dd>左手轉向，右手控制油門同煞車。停定後繼續按住煞車就會倒車，鬆手停低。</dd>
+      <dt>鍵盤</dt><dd>WASD 移動或駕駛，Shift 跑步，空白鍵跳躍或煞車。E 互動，M 導覽，Esc 暫停。</dd>
+    </dl>
+    <button class="accentButton" id="closeHelp">返回主選單</button>
+  </dialog>
+  <output id="diagnostics" hidden></output>
+</body>
+</html>
