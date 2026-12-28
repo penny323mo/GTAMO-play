@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-Hant-MO">
-<head><meta name="afterlight-release" content="ec3b2e66c27182291a0d7b639cdc27f50b5d54beb314c7f592b9ed3b7ec936ca">
+<head><meta name="afterlight-release" content="814b1615cbe4840f51d1bfb6409e7ddfda94a467a5e14967bfe63eba80b8c002">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
   <meta name="theme-color" content="#0b1020">
@@ -12,8 +12,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="./touch.png">
   <link rel="preload" as="font" type="font/woff2" href="./assets/gtamo-tc.woff2" crossorigin>
   <title>GTAmo</title>
-  <script type="module" crossorigin src="./assets/index-Z4xlW4Ri.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-B7bYe6zH.css">
+  <script type="module" crossorigin src="./assets/index-CcWfrPTD.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CFS0xt-v.css">
 </head>
 <body>
   <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
@@ -152,6 +152,7 @@
         </details>
       </footer>
     </div>
+    <small class="menuVersion" id="pauseVersion">v0.2.0</small>
   </section>
   <dialog id="map" aria-labelledby="guideTitle">
     <div class="guide-top">
@@ -206,7 +207,10 @@
         <div id="launchTrack" role="progressbar" aria-label="載入進度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="launchBar"></i></div>
         <button id="retry" hidden>重新載入</button>
       </div>
-      <footer>地圖資料 © OpenStreetMap contributors · ODbL 1.0</footer>
+      <footer>
+        <span>地圖資料 © OpenStreetMap contributors · ODbL 1.0</span>
+        <small class="menuVersion" id="titleVersion">v0.2.0</small>
+      </footer>
     </div>
     <section id="journeySelect" aria-label="選擇起始區" hidden>
       <div class="startHead"><button id="backTitle" aria-label="返回主選單"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><h2>選擇起始區</h2></div>
@@ -224,6 +228,10 @@
     <div class="gameSetting"><b>起始時段</b><div role="group" aria-label="起始時段" data-option="time"><button data-value="11">上午</button><button data-value="15.9">午後</button><button data-value="19.2">夜晚</button></div></div>
     <div class="gameSetting"><b>天氣</b><div role="group" aria-label="天氣" data-option="rain"><button data-value="0">晴天</button><button data-value="1">雨天</button></div></div>
     <div class="gameSetting"><b>步行轉鏡速度</b><div role="group" aria-label="步行轉鏡速度" data-option="look"><button data-value="0.7">慢</button><button data-value="1">標準</button><button data-value="1.35">快</button></div></div>
+    <label id="resolutionSetting" hidden>
+      <span><b id="resolutionTitle">自動調節 3D 解像度</b><small id="resolutionHelp">幀率持續偏低時降低解像度，回順後逐步還原。</small></span>
+      <input type="checkbox" role="switch" id="autoResolution" aria-labelledby="resolutionTitle" aria-describedby="resolutionHelp">
+    </label>
     <div class="dialogActions"><button id="cancelOptions">取消</button><button id="applyOptions" class="accentButton">套用設定</button></div>
   </dialog>
   <dialog id="replaceJourney" class="titleDialog" aria-labelledby="replaceTitle">
