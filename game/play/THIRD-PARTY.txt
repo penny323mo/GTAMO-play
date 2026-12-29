@@ -519,11 +519,13 @@ Casual Walker v1, tevy
 https://tevy.dev/models/casual-walker
 The bodies and Grab3D Walk / Run and tevy idle clips were adapted to the game's skeleton. The tee study has no independent finger weights.
 
-Carnegie Mellon Graphics Lab Motion Capture Database · subjects 07, 16, 78, 104, 127 and 143
+Carnegie Mellon Graphics Lab Motion Capture Database · subjects 07, 09, 16, 78, 104, 127, 132 and 143
 https://mocap.cs.cmu.edu/
 Funded by NSF grant EIA-0196217. BVH conversion by Bruce Hahne.
 Walk, brisk walk, jog and run from 07_09, 07_12, 16_35, 16_36, 16_45 and 16_46.
 Faster paired strides from 78_12 and 78_06.
+Alternate walk and jog from 132_18, 09_07 and 09_09. Shoulder and arm fit adapted to the dressed game rig.
+Alternate sprint pairs 78_12 and 78_06 lower body with 104_37 and 104_48 upper body, matched at foot strike and toe-off.
 90-degree walk, jog and run turns from 16_27, 16_29, 16_41, 16_44, 16_51 and 16_53.
 Walk and run starts and stops from 104_19, 104_53, 16_33 and 127_20.
 Standing half-turn and support changes from 143_32 (frames 336–500).
