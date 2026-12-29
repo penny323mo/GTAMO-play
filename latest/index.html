@@ -126,7 +126,7 @@ small{display:block;color:#d3cbd0}
       read(pin + js, javascript, 'HEAD'), read(pin + css, /^text\/css(?:;|$)/i, 'HEAD')
     ])
     check(await manifest(play) === raw && location.href === entry && !controller.signal.aborted)
-    location.replace(pin)
+    location.replace(pin + '#latest')
   } catch {
     controller.abort()
     fallback('暫時未能核實最新版本，請稍後再試。')

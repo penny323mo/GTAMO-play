@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name":"GTAmo",
+  "short_name":"GTAmo",
+  "lang":"zh-Hant-MO",
+  "description":"由羅馬街出發，喺日落之後探索澳門。",
+  "start_url":"./", "scope":"./",
+  "display":"standalone", "orientation":"any",
+  "theme_color":"#0b1020", "background_color":"#0b1020",
+  "icons":[
+    {"src":"lantern-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"lantern-512.png","sizes":"512x512","type":"image/png"},
+    {"src":"lantern-mask.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
