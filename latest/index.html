@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-Hant-MO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1020">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>GTAmo · 澳門</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px max(22px,env(safe-area-inset-left),env(safe-area-inset-right));font:16px/1.6 "PingFang TC",system-ui,sans-serif;color:#fff6e7;background:#0b1020}
+main{max-width:30em;text-align:center}
+svg{display:block;margin:auto;width:clamp(76px,20vh,138px);height:auto}
+h1{font-size:clamp(29px,7vh,40px);line-height:1.1;margin:7px 0 20px}
+p{margin:6px 0;color:#f3dfd3}
+a{display:inline-flex;align-items:center;min-height:46px;padding:8px 20px;border-radius:8px;color:#1b1314;background:linear-gradient(110deg,#ffcd76,#ff9147 60%,#ff7543);font-weight:700;text-decoration:none;margin:14px 0 4px}
+a:focus-visible{outline:2px solid #fff6e7;outline-offset:4px}
+small{display:block;color:#d3cbd0}
+</style>
+</head>
+<body>
+<main>
+<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="dusk" x2="0" y2="1">
+      <stop stop-color="#fff2a3"/><stop offset=".36" stop-color="#ffba48"/><stop offset=".77" stop-color="#ff522e"/><stop offset="1" stop-color="#ef2a44"/>
+    </linearGradient>
+    <linearGradient id="tail" x2=".35" y2="1">
+      <stop stop-color="#ffdf70"/><stop offset=".36" stop-color="#ff7739"/><stop offset="1" stop-color="#ff283e"/>
+    </linearGradient>
+    <radialGradient id="sky" cy=".44" r=".53">
+      <stop offset=".62" stop-color="#432035"/><stop offset="1" stop-color="#0b1020"/>
+    </radialGradient>
+  </defs>
+  <path fill="#0b1020" d="M0 0h512v512H0z"/>
+  <circle cx="256" cy="229" r="220" fill="url(#sky)"/>
+  <circle cx="256" cy="229" r="181" fill="url(#dusk)"/>
+  <path fill="#ff7c33" d="M76 213h110l-110 7zm357-20-81 6h82z"/>
+  <g fill="#0b1020">
+    <path d="M57 293h33v-55h18v-13h17v13h11v37h12v-65h20v39h14v40h141v-43h18v-26h24v54h13v-86l18-8v72h23v-18h13v44h37l-24 108H68z"/>
+    <path d="M174 315a82 49 0 0 1 164 0zm44-45c0-45-14-79-41-113q36 6 55 54c-6-29-24-48-33-78 22 9 37 29 45 49-9-30-11-57-9-73l14 11c4-20 20-40 41-53l-5 44 24-7c-2 20-11 49-24 74 12-18 26-31 45-39-5 27-24 47-33 74q20-41 46-49c-26 45-40 66-44 106z"/>
+    <path d="M52 319h408v100H52z"/>
+  </g>
+  <path fill="url(#dusk)" d="M250 265q-1-80-31-107 36 26 41 107zm16 0q1-91 31-141-20 51-20 141zm-8-95q-8-45 20-82-10 27-12 55zM207 292q45-36 95 0-49-20-95 0z"/>
+  <path fill="url(#tail)" d="M123 456C144 385 394 374 305 330c-21-11-58-14-108-14 78-8 151 4 164 28 23 43-116 67-141 112z"/>
+  <path fill="url(#dusk)" d="M72 419c29-53 227-63 221-86 55 25-168 54-187 86z"/>
+  <path fill="#ff503b" d="M272 428c38-36 127-53 117-87 30 31-64 62-82 87z"/>
+</svg>
+<h1>GTAmo</h1>
+<p id="status" role="status">正在核對最新版本…</p>
+<div id="fallback" hidden>
+<a id="play" rel="noreferrer">開啟一般入口</a>
+<small>可能開啟舊版。離線時只可試用已儲存嘅版本。</small>
+</div>
+<noscript>請開啟 JavaScript 再試。</noscript>
+</main>
+<script>
+(async () => {
+  const status = document.getElementById('status')
+  const entry = location.href
+  const site = {
+    'https://penny323mo.github.io': '/GTAMO-play/',
+    'https://gtamo.vercel.app': '/'
+  }[location.origin]
+  if (!site || location.pathname !== site + 'latest/') {
+    status.textContent = '請使用官方最新版本入口。'
+    return
+  }
+  const play = location.origin + site + 'play/'
+  function fallback(message) {
+    status.textContent = message
+    document.getElementById('play').href = play
+    document.getElementById('fallback').hidden = false
+  }
+  if (entry !== location.origin + site + 'latest/') {
+    fallback('網址含額外資料，已停止自動跳轉。')
+    return
+  }
+
+  const controller = new AbortController()
+  const timeout = setTimeout(() => controller.abort(), 5500)
+  function check(ok) { if (!ok) throw Error() }
+  async function read(url, type, method = 'GET') {
+    const response = await fetch(url, {
+      method, mode: 'same-origin', credentials: 'omit', redirect: 'error',
+      cache: 'no-store', referrerPolicy: 'no-referrer', signal: controller.signal
+    })
+    check(response.status === 200 && response.url === url && !response.redirected)
+    check(type.test(response.headers.get('content-type') || ''))
+    if (method === 'HEAD') return
+    check(Number(response.headers.get('content-length')) <= 262144)
+    const data = await response.arrayBuffer()
+    check(data.byteLength <= 262144)
+    return new TextDecoder('utf-8', {fatal: true, ignoreBOM: true}).decode(data)
+  }
+  async function sha256(text) {
+    const bytes = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text))
+    return Array.from(new Uint8Array(bytes), n => n.toString(16).padStart(2, '0')).join('')
+  }
+  const json = /^application\/json(?:;|$)/i
+  const javascript = /^(?:application|text)\/(?:x-)?javascript(?:;|$)/i
+  const manifest = base => read(base + 'version.json?check=' + crypto.randomUUID(), json)
+  try {
+    const raw = await manifest(play)
+    const {game, version, files, build} = JSON.parse(raw)
+    check(game === 'GTAmo' && typeof build === 'string' && /^[a-f0-9]{20}$/.test(build))
+    check(typeof version === 'string' && /^\d+\.\d+\.\d+$/.test(version))
+    check(raw === JSON.stringify({game, version, files, build}) + '\n')
+    check(Object.values(files).every(v => typeof v === 'string' && /^[a-f0-9]{64}$/.test(v)))
+    check(files['index.html'] && files['macao.json.gz'] && files['manifest.webmanifest'])
+    const pin = play + build + '/'
+    const [pinned, html, worker] = await Promise.all([
+      manifest(pin), read(pin, /^text\/html(?:;|$)/i), read(pin + 'sw.js', javascript)
+    ])
+    check(pinned === raw && await sha256(html) === files['index.html'])
+    const header = 'const BUILD="' + build + '",FILES=' +
+      JSON.stringify({...files, 'version.json': await sha256(raw)}) + ';\n'
+    check(worker.startsWith(header))
+    const seal = await sha256(JSON.stringify({game, version, files}) + worker.slice(header.length))
+    check(seal.slice(0, 20) === build)
+    const js = html.match(/src="\.\/(assets\/index-[\w-]+\.js)"/)?.[1]
+    const css = html.match(/href="\.\/(assets\/index-[\w-]+\.css)"/)?.[1]
+    check(js && css && files[js] && files[css])
+    await Promise.all([
+      read(pin + js, javascript, 'HEAD'), read(pin + css, /^text\/css(?:;|$)/i, 'HEAD')
+    ])
+    check(await manifest(play) === raw && location.href === entry && !controller.signal.aborted)
+    location.replace(pin)
+  } catch {
+    controller.abort()
+    fallback('暫時未能核實最新版本，請稍後再試。')
+  } finally {
+    clearTimeout(timeout)
+  }
+})()
+</script>
+</body>
+</html>
