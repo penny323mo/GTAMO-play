@@ -4,17 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#0b1020">
-<title>GTAmo 開發預覽</title>
-<style>body{margin:0;min-height:100dvh;display:grid;place-items:center;font:16px/1.6 "PingFang TC",system-ui,sans-serif;color:#fff6e7;background:#0b1020;text-align:center}a{color:#ffcd76}</style>
+<title>GTAmo · 澳門</title>
+<link rel="canonical" href="https://penny323mo.github.io/GTAMO/">
+<meta http-equiv="refresh" content="0;url=/GTAMO/">
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;font:16px/1.6 "PingFang TC",system-ui,sans-serif;color:#fff6e7;background:#0b1020}a{color:#ffcd76}</style>
 </head>
-<body>
-<main><p id="status">正在開啟最新開發預覽版…</p><p><a href="../game/">返回正式版</a></p></main>
-<script>
-fetch('./current.json?check='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(({build})=>{
-  if(!/^[a-f0-9]{20}$/.test(build))throw Error()
-  location.replace('./play/'+build+'/'+location.search)
-}).catch(()=>{document.getElementById('status').textContent='暫時未能開啟，請稍後再試。'})
-</script>
+<body><p>GTAmo 已搬返主頁。<a href="/GTAMO/">開啟最新版</a></p>
+<script>location.replace('/GTAMO/')</script>
 </body>
 </html>
