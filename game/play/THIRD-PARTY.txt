@@ -528,6 +528,7 @@ Alternate walk and jog from 132_18, 09_07 and 09_09. Shoulder and arm fit adapte
 Alternate sprint pairs 78_12 and 78_06 lower body with 104_37 and 104_48 upper body, matched at foot strike and toe-off.
 90-degree walk, jog and run turns from 16_27, 16_29, 16_41, 16_44, 16_51 and 16_53.
 Walk and run starts and stops from 104_19, 104_53, 16_33 and 127_20.
+Run-to-stop study from 143_02 (frames 58 to 134), with projected travel and estimated foot contacts at 120 Hz.
 Standing half-turn and support changes from 143_32 (frames 336–500).
 Run Jump Over excerpts from 127_25, 127_26, 127_27 and 127_28.
 Punch, counter and kick balance from 143_23 and 143_24.
